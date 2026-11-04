@@ -5,7 +5,7 @@ metadata:
   version: "0.1.17"
 ---
 
-# 设计规范反推与梳理 SOP
+# xiangsu100-design-spec-research-sop
 
 学生提供项目与证据并做采纳决定。AI 帮学生规划采集、归纳候选，并把已确认规则整理成可交付的规范资产。
 
