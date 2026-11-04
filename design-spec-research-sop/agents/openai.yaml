@@ -1,0 +1,3 @@
+interface:
+  display_name: "设计规范反推与梳理"
+  short_description: "从改版任务和截图出发，规划采集、校验候选并整理成可复用的设计规范"
