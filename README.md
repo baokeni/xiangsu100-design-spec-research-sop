@@ -1,6 +1,8 @@
-# 设计规范反推与梳理 Skill · 学生试跑版 v0.1.17
+# xiangsu100-design-spec-research-sop
 
-[下载 v0.1.17 学生试跑包](design-spec-research-sop-v0.1.17.zip)
+从界面截图反推设计规范，核对候选规则，再将确认的规则整理成可复用的设计资产。
+
+当前版本为 v0.1.17。[下载 v0.1.17 ZIP](design-spec-research-sop-v0.1.17.zip)
 
 解压后，把整个 `design-spec-research-sop` 文件夹复制到自己的项目文件夹里。在 Codex 打开这个项目，然后发「请先读取 `design-spec-research-sop/SKILL.md`，按它帮我从第 1 步开始」。已经加载 Skill 的同学可以直接调用 `$design-spec-research-sop`。 [Skill 入口](design-spec-research-sop/SKILL.md)
 
